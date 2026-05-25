@@ -1,0 +1,126 @@
+{
+    "version": "1.0.0",
+    "discord": {
+        "clientId": "YOUR_DISCORD_APP_CLIENT_ID",
+        "smallImageText": "모여봐요 수현의숲",
+        "smallImageKey": "seal-circle"
+    },
+    "rss": "https://gtvtyuio6674.github.io/SuhyeonForestDist/news.xml",
+    "servers": [
+        {
+            "id": "suhyeonforest",
+            "name": "모여봐요 수현의숲",
+            "description": "모여봐요 수현의숲 마인크래프트 서버입니다.",
+            "icon": "https://gtvtyuio6674.github.io/SuhyeonForestDist/icon.png",
+            "version": "1.21.1",
+            "address": "25.32.128.227",
+            "minecraftVersion": "1.21.1",
+            "discord": {
+                "shortId": "수현의숲",
+                "largeImageText": "모여봐요 수현의숲",
+                "largeImageKey": "seal-circle"
+            },
+            "mainServer": true,
+            "autoconnect": false,
+            "javaOptions": {
+                "supported": ">=21.0.0",
+                "suggestedMajor": 21,
+                "distribution": "TEMURIN"
+            },
+            "modules": [
+                {
+                    "id": "net.fabricmc:fabric-loader:0.16.10",
+                    "name": "Fabric Loader",
+                    "type": "FabricMod",
+                    "artifact": {
+                        "size": 0,
+                        "url": "https://maven.fabricmc.net/net/fabricmc/fabric-loader/0.16.10/fabric-loader-0.16.10.jar"
+                    },
+                    "subModules": [
+                        {
+                            "id": "net.fabricmc:tiny-mappings-parser:0.3.0+build.17",
+                            "name": "Tiny Mappings Parser",
+                            "type": "Library",
+                            "artifact": {
+                                "size": 0,
+                                "url": "https://maven.fabricmc.net/net/fabricmc/tiny-mappings-parser/0.3.0+build.17/tiny-mappings-parser-0.3.0+build.17.jar"
+                            }
+                        },
+                        {
+                            "id": "net.fabricmc:sponge-mixin:0.15.4+mixin.0.8.7",
+                            "name": "Sponge Mixin",
+                            "type": "Library",
+                            "artifact": {
+                                "size": 0,
+                                "url": "https://maven.fabricmc.net/net/fabricmc/sponge-mixin/0.15.4+mixin.0.8.7/sponge-mixin-0.15.4+mixin.0.8.7.jar"
+                            }
+                        },
+                        {
+                            "id": "net.fabricmc:tiny-remapper:0.10.4",
+                            "name": "Tiny Remapper",
+                            "type": "Library",
+                            "artifact": {
+                                "size": 0,
+                                "url": "https://maven.fabricmc.net/net/fabricmc/tiny-remapper/0.10.4/tiny-remapper-0.10.4.jar"
+                            }
+                        },
+                        {
+                            "id": "net.fabricmc:access-widener:2.1.0",
+                            "name": "Access Widener",
+                            "type": "Library",
+                            "artifact": {
+                                "size": 0,
+                                "url": "https://maven.fabricmc.net/net/fabricmc/access-widener/2.1.0/access-widener-2.1.0.jar"
+                            }
+                        },
+                        {
+                            "id": "org.ow2.asm:asm:9.7",
+                            "name": "ASM",
+                            "type": "Library",
+                            "artifact": {
+                                "size": 0,
+                                "url": "https://repo1.maven.org/maven2/org/ow2/asm/asm/9.7/asm-9.7.jar"
+                            }
+                        },
+                        {
+                            "id": "org.ow2.asm:asm-analysis:9.7",
+                            "name": "ASM Analysis",
+                            "type": "Library",
+                            "artifact": {
+                                "size": 0,
+                                "url": "https://repo1.maven.org/maven2/org/ow2/asm/asm-analysis/9.7/asm-analysis-9.7.jar"
+                            }
+                        },
+                        {
+                            "id": "org.ow2.asm:asm-commons:9.7",
+                            "name": "ASM Commons",
+                            "type": "Library",
+                            "artifact": {
+                                "size": 0,
+                                "url": "https://repo1.maven.org/maven2/org/ow2/asm/asm-commons/9.7/asm-commons-9.7.jar"
+                            }
+                        },
+                        {
+                            "id": "org.ow2.asm:asm-tree:9.7",
+                            "name": "ASM Tree",
+                            "type": "Library",
+                            "artifact": {
+                                "size": 0,
+                                "url": "https://repo1.maven.org/maven2/org/ow2/asm/asm-tree/9.7/asm-tree-9.7.jar"
+                            }
+                        },
+                        {
+                            "id": "org.ow2.asm:asm-util:9.7",
+                            "name": "ASM Util",
+                            "type": "Library",
+                            "artifact": {
+                                "size": 0,
+                                "url": "https://repo1.maven.org/maven2/org/ow2/asm/asm-util/9.7/asm-util-9.7.jar"
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}
